@@ -8,23 +8,23 @@ import {
   ArrowRight, CheckCircle2, Users, Building2, Award, CalendarDays, ArrowUpRight,
 } from "lucide-react";
 
-import hero1 from "@/assets/image.png.asset.json";
-import logo from "@/assets/image-2.png.asset.json";
-import img3 from "@/assets/image-3.png.asset.json";
-import img4 from "@/assets/image-4.png.asset.json";
-import img5 from "@/assets/image-5.png.asset.json";
-import img6 from "@/assets/image-6.png.asset.json";
-import principal from "@/assets/image-7.png.asset.json";
-import img8 from "@/assets/image-8.png.asset.json";
-import img9 from "@/assets/image-9.png.asset.json";
-import img10 from "@/assets/image-10.png.asset.json";
+import hero1 from "@/assets/image.png";
+import logo from "@/assets/image-2.png";
+import img3 from "@/assets/image-3.png";
+import img4 from "@/assets/image-4.png";
+import img5 from "@/assets/image-5.png";
+import img6 from "@/assets/image-6.png";
+import principal from "@/assets/image-7.png";
+import img8 from "@/assets/image-8.png";
+import img9 from "@/assets/image-9.png";
+import img10 from "@/assets/image-10.png";
 
 export const Route = createFileRoute("/")({
   component: HomePage,
   head: () => ({
     meta: [
-      { property: "og:image", content: hero1.url },
-      { property: "twitter:image", content: hero1.url },
+      { property: "og:image", content: hero1 },
+      { property: "twitter:image", content: hero1 },
     ],
     links: [{ rel: "canonical", href: "/" }],
   }),
@@ -91,7 +91,7 @@ function Header() {
         <div className={`mx-auto max-w-7xl px-4 sm:px-6 transition-all duration-300 ${scrolled ? "glass rounded-2xl mt-2 shadow-lg shadow-black/5" : ""}`}>
           <div className="flex items-center justify-between h-14">
             <a href="#home" className="flex items-center gap-2.5">
-              <img src={logo.url} alt="Balaji Global Academy" className="w-10 h-10 rounded-full object-cover ring-2 ring-white shadow" />
+              <img src={logo} alt="Balaji Global Academy" className="w-10 h-10 rounded-full object-cover ring-2 ring-white shadow" />
               <div className="leading-tight">
                 <div className="font-display font-bold text-[color:var(--primary)] text-sm sm:text-base">Balaji Global Academy</div>
                 <div className="text-[10px] text-muted-foreground tracking-wider uppercase">CBSE • Mainpuri</div>
@@ -126,7 +126,7 @@ function Header() {
           >
             <div className="flex items-center justify-between p-5">
               <div className="flex items-center gap-2 text-white">
-                <img src={logo.url} className="w-9 h-9 rounded-full" alt="" />
+                <img src={logo} className="w-9 h-9 rounded-full" alt="" />
                 <span className="font-display font-bold">Balaji Global</span>
               </div>
               <button onClick={() => setOpen(false)} className="p-2 text-white"><X className="w-6 h-6" /></button>
@@ -168,11 +168,11 @@ function FloatingIcon({ icon: Icon, className, delay = 0 }: { icon: any; classNa
 }
 
 const HERO_SLIDES = [
-  { src: hero1.url, alt: "Balaji Global Academy students" },
-  { src: img3.url, alt: "Campus life at Balaji Global Academy" },
-  { src: img4.url, alt: "Students in classroom" },
-  { src: img5.url, alt: "Cultural activities" },
-  { src: img10.url, alt: "Smart classrooms" },
+  { src: hero1, alt: "Balaji Global Academy students" },
+  { src: img3, alt: "Campus life at Balaji Global Academy" },
+  { src: img4, alt: "Students in classroom" },
+  { src: img5, alt: "Cultural activities" },
+  { src: img10, alt: "Smart classrooms" },
 ];
 
 function HeroSlideshow() {
@@ -207,7 +207,7 @@ function HeroSlideshow() {
         ))}
       </div>
       <div className="absolute bottom-5 left-5 right-5 flex items-center gap-3 glass rounded-2xl p-3">
-        <img src={logo.url} className="w-11 h-11 rounded-full object-cover" alt="" />
+        <img src={logo} className="w-11 h-11 rounded-full object-cover" alt="" />
         <div>
           <div className="text-sm font-semibold text-[color:var(--primary)]">CBSE Recognized</div>
           <div className="text-[11px] text-muted-foreground">Affiliation No. 2133437</div>
@@ -321,10 +321,10 @@ function About() {
         <Reveal>
           <div className="relative">
             <div className="grid grid-cols-2 gap-4">
-              <img src={img4.url} className="rounded-2xl aspect-[4/5] object-cover shadow-xl" alt="Students at Balaji Global Academy" />
+              <img src={img4} className="rounded-2xl aspect-[4/5] object-cover shadow-xl" alt="Students at Balaji Global Academy" />
               <div className="space-y-4 pt-8">
-                <img src={img10.url} className="rounded-2xl aspect-square object-cover shadow-xl" alt="Classroom" />
-                <img src={img5.url} className="rounded-2xl aspect-square object-cover shadow-xl" alt="Cultural activities" />
+                <img src={img10} className="rounded-2xl aspect-square object-cover shadow-xl" alt="Classroom" />
+                <img src={img5} className="rounded-2xl aspect-square object-cover shadow-xl" alt="Cultural activities" />
               </div>
             </div>
             <div className="absolute -bottom-6 -left-6 glass rounded-2xl p-4 shadow-2xl hidden sm:flex items-center gap-3">
@@ -443,7 +443,7 @@ function Principal() {
                 <div className="grid md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.4fr)]">
                   {/* Image side */}
                   <div className="relative min-h-[300px] md:min-h-full" style={{ transform: "translateZ(30px)" }}>
-                    <img src={principal.url} alt="Balaji Global Academy leadership" className="absolute inset-0 w-full h-full object-cover" />
+                    <img src={principal} alt="Balaji Global Academy leadership" className="absolute inset-0 w-full h-full object-cover" />
                     <div className="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-[color:var(--primary)]/85 via-[color:var(--primary)]/20 to-transparent" />
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.25),transparent_60%)] mix-blend-overlay" />
                     <div className="absolute top-4 left-4">
@@ -622,11 +622,11 @@ function Academics() {
 
 function Facilities() {
   const facilities = [
-    { icon: Cpu, t: "Smart Classes", img: img10.url },
+    { icon: Cpu, t: "Smart Classes", img: img10 },
     { icon: Cpu, t: "Computer Lab" },
     { icon: Beaker, t: "Science Laboratory" },
     { icon: Library, t: "Library" },
-    { icon: Trophy, t: "Sports Facilities", img: img6.url },
+    { icon: Trophy, t: "Sports Facilities", img: img6 },
     { icon: Bus, t: "Transport" },
     { icon: Video, t: "CCTV Security" },
     { icon: Flame, t: "Fire Safety" },
@@ -707,7 +707,7 @@ function SmartEducation() {
               className="relative mx-auto max-w-md aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl ring-1 ring-white/10"
               style={{ perspective: "1000px" }}
             >
-              <img src={img10.url} alt="Smart classroom" className="w-full h-full object-cover" />
+              <img src={img10} alt="Smart classroom" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[color:var(--primary)]/60 to-transparent" />
               <div className="absolute top-4 left-4 right-4 flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
@@ -750,10 +750,10 @@ function SmartEducation() {
 
 function StudentLifeReal() {
   const items = [
-    { icon: Trophy, t: "Sports", img: img6.url },
-    { icon: Music2, t: "Music", img: img9.url },
-    { icon: Palette, t: "Art & Craft", img: img5.url },
-    { icon: Sparkles, t: "Cultural", img: img4.url },
+    { icon: Trophy, t: "Sports", img: img6 },
+    { icon: Music2, t: "Music", img: img9 },
+    { icon: Palette, t: "Art & Craft", img: img5 },
+    { icon: Sparkles, t: "Cultural", img: img4 },
   ];
   return (
     <section id="student-life" className="py-24">
@@ -830,14 +830,14 @@ function Achievements() {
 function Gallery() {
   const cats = ["All", "Campus", "Events", "Sports", "Activities"];
   const shots = [
-    { src: hero1.url, cat: "Events" },
-    { src: img3.url, cat: "Events" },
-    { src: img4.url, cat: "Campus" },
-    { src: img5.url, cat: "Activities" },
-    { src: img6.url, cat: "Sports" },
-    { src: img8.url, cat: "Events" },
-    { src: img9.url, cat: "Activities" },
-    { src: img10.url, cat: "Campus" },
+    { src: hero1, cat: "Events" },
+    { src: img3, cat: "Events" },
+    { src: img4, cat: "Campus" },
+    { src: img5, cat: "Activities" },
+    { src: img6, cat: "Sports" },
+    { src: img8, cat: "Events" },
+    { src: img9, cat: "Activities" },
+    { src: img10, cat: "Campus" },
   ];
   const [cat, setCat] = useState("All");
   const [zoom, setZoom] = useState<string | null>(null);
@@ -1107,7 +1107,7 @@ function Footer() {
         <div className="grid md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
-              <img src={logo.url} className="w-12 h-12 rounded-full ring-2 ring-white/10" alt="" />
+              <img src={logo} className="w-12 h-12 rounded-full ring-2 ring-white/10" alt="" />
               <div>
                 <div className="font-display font-bold text-white text-lg">Balaji Global Academy</div>
                 <div className="text-xs text-white/60">CBSE • Mainpuri • Since 2016</div>
